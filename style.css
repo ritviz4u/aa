@@ -1,0 +1,38 @@
+body{
+margin:0;
+font-family:Arial,sans-serif;
+background:#000;
+color:#fff;
+text-align:center;
+overflow:hidden;
+}
+.slide{
+display:none;
+height:100vh;
+padding:30px;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+}
+.active{display:flex;}
+.gift-box{
+font-size:120px;
+cursor:pointer;
+animation:bounce 1.5s infinite;
+}
+button{
+padding:12px 24px;
+border:none;
+border-radius:25px;
+cursor:pointer;
+}
+@keyframes bounce{
+50%{transform:translateY(-10px);}
+}
+.fade{
+animation:fade 1s;
+}
+@keyframes fade{
+from{opacity:0}
+to{opacity:1}
+}
